@@ -115,14 +115,14 @@ describe('Analytics integration (gtag.js / Sentry)', () => {
     const body = render('production')
     expect(body).toContain(`gtag/js?id=${gaIds.production}`)
     expect(body).toContain(`gtag('config', '${gaIds.production}'`)
-    expect(body).toContain(`https://js.sentry-cdn.com/${sentryIds.production}.min.js`)
+    expect(body).toContain(`https://sentry.srly.io/js-sdk-loader/${sentryIds.production}.min.js`)
   })
 
   it('uses the stage IDs under the stage environment', () => {
     const body = render('stage')
     expect(body).toContain(`gtag/js?id=${gaIds.stage}`)
     expect(body).toContain(`gtag('config', '${gaIds.stage}'`)
-    expect(body).toContain(`https://js.sentry-cdn.com/${sentryIds.stage}.min.js`)
+    expect(body).toContain(`https://sentry.srly.io/js-sdk-loader/${sentryIds.stage}.min.js`)
   })
 
   it('pins the GA4 client_id to the device rather than the _ga cookie', () => {
@@ -150,7 +150,7 @@ describe('Analytics integration (gtag.js / Sentry)', () => {
     const body = render(undefined)
     expect(body).not.toContain('googletagmanager.com/gtag/js')
     expect(body).not.toContain('gtag(')
-    expect(body).not.toContain('sentry-cdn.com')
+    expect(body).not.toContain('js-sdk-loader')
     expect(body).not.toContain('id=""')
   })
 })

@@ -1,6 +1,6 @@
 export const sentryIds = {
-  stage: 'bcd35952132d4cb3b72197d4955c51ed',
-  production: '00b0ce5f09514ab29983da9f5e62c572'
+  stage: '5982ec488de361674a48397adc7a9dda',
+  production: 'f42197320335f85fb611f7d6b985a04c'
 }
 
 export const gaIds = {

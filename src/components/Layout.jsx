@@ -30,7 +30,7 @@ const Layout = (props) => html`<!DOCTYPE html>
       <link rel="stylesheet" href="/static/styles/main.css?v=${props.v}" />
       ${props.sentryId
         ? html`<script
-            src="https://js.sentry-cdn.com/${props.sentryId}.min.js"
+            src="https://sentry.srly.io/js-sdk-loader/${props.sentryId}.min.js"
             crossorigin="anonymous"
           ></script>`
         : ''}
