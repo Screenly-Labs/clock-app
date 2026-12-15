@@ -5,6 +5,7 @@
     "": {
       "name": "clock-app",
       "dependencies": {
+        "@hono/cloudflare-workers": "^1.0.1",
         "@screenly-labs/signage-kit": "github:Screenly-Labs/signage-kit#2026.10.0",
         "hono": "^5.0.1",
       },
@@ -130,6 +131,8 @@
     "@fontsource/space-mono": ["@fontsource/space-mono@5.3.0", "", {}, "sha512-FrpBMOVWn3PRdRHlrZWC55X3kZG/2BTH7SM5ZyS/bky3iKya2BturI5lk+t0RoDQL2JyHzURsVq/EisCsxpI5A=="],
 
     "@happy-dom/global-registrator": ["@happy-dom/global-registrator@21.0.4", "", { "dependencies": { "@types/node": ">=20.0.0", "happy-dom": "^21.0.4" } }, "sha512-Bbr0hW9hhDhBf3Jp0EyDlkCbFgbr0z2jd3BMKYOYW+fOkPM4Nx195GMXyCtRCGEgoNn6i09FabXrSkNFm2ONzg=="],
+
+    "@hono/cloudflare-workers": ["@hono/cloudflare-workers@1.0.1", "", { "peerDependencies": { "hono": ">=4.13.9 || ^5.0.0-0" } }, "sha512-mKhDaW1N6F0WEMMsQh2v6HKyeNtNkK1wzjiW2yKF53HGf5nCElLWsPYFWGQJYLS1mugSfY7VsFsLKOTANkR6xQ=="],
 
     "@img/colour": ["@img/colour@1.1.0", "", {}, "sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ=="],
 

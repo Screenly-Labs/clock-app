@@ -16,6 +16,7 @@
   },
   "license": "AGPL-3.0-only",
   "dependencies": {
+    "@hono/cloudflare-workers": "^1.0.1",
     "@screenly-labs/signage-kit": "github:Screenly-Labs/signage-kit#2026.10.0",
     "hono": "^5.0.1"
   },
