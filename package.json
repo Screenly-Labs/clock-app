@@ -21,12 +21,12 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.10",
-    "@cloudflare/workers-types": "^5.20261202.1",
+    "@cloudflare/workers-types": "^5.20261209.1",
     "@happy-dom/global-registrator": "^21.0.4",
     "browserslist": "^4.29.6",
     "esbuild": "^0.28.2",
     "lightningcss": "^1.33.0",
     "qrcode": "^1.5.4",
-    "wrangler": "^4.171.0"
+    "wrangler": "^4.173.1"
   }
 }
